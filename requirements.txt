@@ -1,0 +1,20 @@
+# ---- Core data analysis (beginner-friendly, required) ----
+pandas>=2.0
+numpy>=1.24
+
+# ---- Visualization ----
+matplotlib>=3.7
+seaborn>=0.12          # used only for a few nicer statistical charts
+plotly>=5.15           # interactive charts + interactive maps
+folium>=0.14           # interactive route maps saved as .html
+
+# ---- Distance calculations ----
+haversine>=2.8         # simple great-circle distance between two lat/lon points
+
+# ---- Notebook environment ----
+jupyter>=1.0
+notebook>=7.0
+
+# ---- OPTIONAL geospatial (advanced, comment out if install is hard on Windows) ----
+# geopandas>=0.14
+# shapely>=2.0
